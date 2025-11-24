@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Jurídico QUEZADA</title>
+    <link rel="stylesheet" href="estudioJURIDICO.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+<body>
+
+    <header class="navbar">
+        <div class="contenedor">
+            <h1 class="titulo">ESTUDIO JURÍDICO QUEZAnnMJJDA</h1>
+            <div class="menu-toggle" aria-label="Abrir menú de navegación">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Areas de práctica</a></li>
+                </ul>
+                </nav>
+        </div>
+    </header>
+
+    <section class="cajaContenedor" id="inicio">
+        <div class="cajaTransparente">
+            <h2>Acompañandote en el proceso</h2>
+            </div>
+    </section>
+
+    <main class="movimiento">
+        <section id="nosotros" class="espacioUno">
+            <div class="contenedor">
+                <h2>Sobre Nosotros</h2>
+            </div>
+        </section>
+
+        <section class="pages">
+             <div class="contenedor-imagen-texto">
+            <img src="abogado.jpeg" alt="aca van los abogados" class="imagen-derecha">
+        </div>
+        
+            <div class="cartas">
+                <div class="cartaInfo">
+                    <p>En Estudio Juridico Quezada, somos un trio de abogados dedicados a brindar soluciones legales integrales y personalizadas. Con de +27 años de experiencia y un profundo conocimiento del marco jurídico, nos esforzamos por proteger los intereses de nuestros clientes con ética y profesionalismo.</p>
+                    <p>Nuestra misión es ofrecer asesoramiento legal de la más alta calidad, con un enfoque en la comunicación clara y el trato cercano.</p>
+                </div>
+            </div>
+        </section> 
+       
+
+        <section id="servicios" class="espacioUno">
+            <div class="contenedor">
+                
+                <h2>áreas de práctica</h2>
+                <div class="servicios">
+                    <div class="serviciosUnoporUno">
+                        
+                            <h3>Accidentes de Trabajo</h3>
+                            <p>Asesoramos integralmente a trabajadores que han sufrido lesiones o enfermedades en su actividad laboral.</p>
+                        
+                    </div>
+                    <div class="serviciosUnoporUno">
+                        <h3>Conflictos Familiares</h3>
+                        <p>Brindamos acompañamiento sensible y estratégico en asuntos que tocan el núcleo familiar, como divorcios, determinación de régimen de comunicación y cuidado personal de hijos, o procesos sucesorios. Nuestro trabajo se centra en la mediación y la representación judicial para resolver el conflicto con la mayor celeridad y resguardar siempre el bienestar de nuestros representados.</p>
+                    </div>
+                    <div class="serviciosUnoporUno">
+                        <h3>Daño y Perjuicio</h3>
+                        <p>Defendemos sus derechos a ser resarcidos ante todo daño o perjuicio, moral o material, provocado por la acción u omisión de terceros.</p>
+                    </div>
+                    <div class="serviciosUnoporUno">
+                        <h3>Accidentes de Tránsito</h3>
+                        <p>Ofrecemos representación inmediata y efectiva a víctimas de siniestros viales, ya sean conductores, acompañantes o peatones.</p>
+                    </div>
+                    <div class="serviciosUnoporUno">
+                        <h3>Elaboración de Contratos</h3>
+                        <p>Redactamos y revisamos todo tipo de instrumentos contractuales con la máxima rigurosidad técnica. Nuestro asesoramiento garantiza que cada acuerdo cumpla con la normativa vigente, sea claro en sus términos y proteja eficazmente sus intereses ante cualquier potencial contingencia futura.</p>
+                    </div>
+                    <div class="serviciosUnoporUno">
+                        <h3>Derecho Administrativo</h3>
+                        <p>Asesoramos a particulares y empresas en sus relaciones con el Estado y los organismos públicos</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <p>Nuestro contacto: 299 429-8200 </p>
+            <p> © | Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', () => {
+            const nav = document.querySelector('.navbar nav');
+            nav.classList.toggle('active');
+        });
+        
+        // Cierra el menú cuando se hace clic en un enlace (para mejor UX en móvil)
+        document.querySelectorAll('.navbar nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                const nav = document.querySelector('.navbar nav');
+                nav.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

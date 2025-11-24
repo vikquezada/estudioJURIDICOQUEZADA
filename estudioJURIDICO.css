@@ -1,0 +1,337 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff; 
+    color: #333;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.espacioUno {
+    padding: 25px 0;
+}
+
+/* --- Navbar (Escritorio) --- */
+.navbar {
+    background-color:rgb(45, 122, 64);
+    color: #fff;
+    padding: 15px 0;
+    position: fixed; 
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    font-family: "Cinzel", serif;
+    font-weight: 700;
+}
+
+.navbar .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .titulo {
+    margin: 0;
+    font-size: 1.8em;
+    padding-left: 5px;
+}
+
+/* Ocultar el botón de menú de hamburguesa por defecto (Escritorio) */
+.menu-toggle {
+    display: none; 
+    cursor: pointer;
+}
+
+.navbar nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Mantiene la lista en línea en escritorio */
+    align-items: center;
+}
+
+.navbar nav ul li {
+    margin-left: 10px;
+}
+
+.navbar nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar nav ul li a:hover {
+    color: rgb(0, 0, 0);  
+}
+
+/* **SE HA ELIMINADO EL CSS PARA EL CONTENEDOR Y BOTÓN DE BÚSQUEDA** */
+
+
+/* --- Contenido Principal --- */
+.cajaContenedor {
+    background: url(libros.png) no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    color: #fff; 
+    position: relative; 
+    margin-top: 70px; 
+    font-size: medium;
+}
+
+.cajaTransparente {
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.cajaTransparente h2 {
+    font-size: 3.3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    color: #fff; /* Asegura que el color sea blanco en el banner */
+}
+
+.cajaTransparente p {
+     color: #fff; /* Asegura que el color sea blanco en el banner */
+     font-size: 1.5em;
+     margin-bottom: 30px;
+}
+
+
+.movimiento {
+    background-color: #fff; 
+    padding-top: 20px; 
+}
+
+.contenedor-imagen-texto {
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.imagen-derecha {
+   position: absolute;
+   width: 348px;
+   height: auto; 
+   right: 10%;
+   bottom: -350px; 
+   max-width: 90%;
+   height: auto;
+}
+
+.pages {
+  margin-bottom: 44px;
+  padding-left: 65px;
+}
+
+.cartas {
+    display: flex;
+    justify-content: flex-start;
+    padding: 5px;
+    gap: 2rem;
+}
+
+.cartaInfo {
+  background-color: rgb(255, 255, 255);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+  text-align: left;
+  width: 600px;
+  padding: 1rem;
+  color: rgb(0, 0, 0);
+}
+
+.boton {
+  display: inline-block;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  background-color: #e0e0e0;
+}
+
+.boton:hover{
+    transform: scale(1.1);
+}
+
+h2 {
+    text-align: left;
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    color: rgb(146, 25, 25);
+    font-family: "Cinzel", serif;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.serviciosUnoporUno {                 
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.serviciosUnoporUno:hover {
+    transform: translateY(-5px);
+}
+
+.serviciosUnoporUno h3 {
+    color: rgb(45, 122, 64);
+    margin-top: 44px;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    font-family: "Cinzel", serif;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(146, 25, 25);
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+/* ==================================== */
+/* MEDIA QUERIES RESPONSIVO (Móvil)    */
+/* ==================================== */
+
+/* Tablet y Móvil (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .navbar .contenedor {
+        flex-direction: row; 
+        justify-content: space-between;
+    }
+
+    /* Mostrar el botón de menú de hamburguesa SOLO en móvil */
+    .menu-toggle {
+        display: block; 
+        color: #fff;
+        font-size: 1.5em;
+        order: 2; 
+        margin-right: 15px;
+    }
+    
+    /* Ocultar la navegación normal en móvil */
+    .navbar nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgb(45, 122, 64);
+        position: absolute;
+        top: 65px; 
+        left: 0;
+        padding-bottom: 10px;
+        box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+    }
+    
+    /* Mostrar la navegación cuando se hace clic en el botón de menú */
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .navbar nav ul li {
+        margin: 10px 0;
+        width: 100%;
+        text-align: left;
+        padding-left: 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separador visual */
+    }
+    
+    .navbar nav ul li:last-child {
+        border-bottom: none;
+    }
+
+    /* Estilos de Contenido (Mantener el responsivo previo) */
+    .hero-content h2 {
+        font-size: 2.5em;
+    }
+
+    .hero-content p {
+        font-size: 1.2em;
+    }
+    
+    .pages {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .cartas {
+        flex-direction: column; 
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+    .cartaInfo {
+        width: 90%; 
+        max-width: none;
+        text-align: left;
+    }
+    
+    .imagen-derecha {
+        position: static; 
+        width: 100%;
+        max-width: 400px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .contenedor-imagen-texto {
+        padding-bottom: 20px;
+    }
+
+    .servicios {
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* Móvil Pequeño (max-width: 600px) */
+@media (max-width: 600px) {
+    .navbar .titulo {
+        font-size: 1.5em;
+    }
+
+    .cajaTransparente {
+        padding: 20px;
+    }
+
+    .cajaTransparente h2 {
+        font-size: 2em;
+    }
+
+    .cajaTransparente p {
+        font-size: 1em;
+    }
+}
